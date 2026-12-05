@@ -1,0 +1,12 @@
+{
+  "name": "dev-time-billing",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Marcus V. Neves • NVX (https://github.com/mvneves-dev)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/mvneves-dev/dev-time-billing.git" },
+  "scripts": { "dev": "vite", "build": "tsc -b && vite build", "preview": "vite preview" },
+  "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "react": "^18.3.1", "react-dom": "^18.3.1", "lucide-react": "^0.468.0" },
+  "devDependencies": { "typescript": "~5.6.3", "tailwindcss": "^3.4.17", "postcss": "^8.4.49", "autoprefixer": "^10.4.20", "@types/react": "^18.3.12", "@types/react-dom": "^18.3.1" }
+}

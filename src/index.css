@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-app:#0A0A0C; --bg-surface:#111114; --bg-elevated:#18181C; --bg-hover:#1F1F25;
+  --border:#26262E; --border-strong:#3A3A46; --text-primary:#F4F4F6; --text-secondary:#A1A1AA;
+  --text-muted:#71717A; --btn-primary-bg:#F4F4F6; --accent:#D4AF37; --accent-soft:rgba(212,175,55,.12);
+  --accent-border:rgba(212,175,55,.32); --status-ok:#4ADE80; --status-warn:#FBBF24; --status-danger:#F87171;
+  font-family:Inter,system-ui,sans-serif; color:var(--text-primary); background:var(--bg-app); font-synthesis:none;
+  text-rendering:optimizeLegibility; font-optical-sizing:auto;
+}
+*{box-sizing:border-box} html,body,#root{height:100%;margin:0} body{font-size:13px} button,input,select,textarea{font:inherit} button{cursor:pointer}
+.mono{font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums lining-nums}.tabular-nums{font-variant-numeric:tabular-nums lining-nums}
+::-webkit-scrollbar{width:7px;height:7px}::-webkit-scrollbar-thumb{background:#3A3A46;border-radius:4px}::-webkit-scrollbar-track{background:transparent}
+@page{size:A4;margin:0}
+@media print {
+  html,body,#root{width:210mm;height:auto;min-height:0;background:#fff!important;color:#111318!important;overflow:visible!important}
+  body *{visibility:hidden!important} .invoice-print,.invoice-print *{visibility:visible!important}
+  .invoice-print{position:absolute!important;left:0!important;top:0!important;width:210mm!important;min-height:297mm!important;margin:0!important;box-shadow:none!important;background:#fff!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .invoice-print .invoice-items,.invoice-print .invoice-totals{break-inside:avoid;page-break-inside:avoid}
+}
